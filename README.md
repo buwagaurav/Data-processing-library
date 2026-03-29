@@ -65,6 +65,17 @@ mvn test
 
 ---
 
+## Running the Application (Demo)
+
+A simple `Main` class is included to demonstrate how the library can be used.
+
+### Run using Maven
+
+```
+mvn compile
+mvn exec:java -Dexec.mainClass="com.dataprocessing.Main"
+```
+---
 ## Design Overview
 
 ### Streaming Processing
